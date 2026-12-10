@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF9F5">
+  <title>DriveVerse — Agentic Driving World Modeling</title>
+  <meta name="description" content="DriveVerse is an agentic driving world model coupling scenario generation, online adversarial actor control, and multi-view video synthesis for closed-loop policy evaluation.">
+  <meta property="og:title" content="DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation">
+  <meta property="og:description" content="Autonomous safety-critical scenario generation, closed-loop interaction, and reference-grounded driving policy evaluation.">
+  <meta property="og:image" content="assets/teaser.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261210-v8">
+  <script src="content.js?v=20261210-v8" defer></script>
+  <script src="app.js?v=20261210-v8" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>DriveVerse
+      </a>
+      <div class="nav-links">
+        <a href="#video">Video</a>
+        <a href="#framework">Framework</a>
+        <a href="#showcase">DriveForge</a>
+        <a href="#results">Benchmark</a>
+        <a href="#bibtex">BibTeX</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="eyebrow">Agentic Driving World Modeling</div>
+      <h1 id="hero-title">DriveVerse</h1>
+      <p class="paper-title">Agentic Driving World Modeling for Generation, Simulation and Evaluation</p>
+
+      <div class="authors" aria-label="Authors">
+        <span><a href="https://young-tianyi.github.io/" target="_blank" rel="noopener">Tianyi Yang</a><sup>1,2*</sup></span>
+        <span>Chenjin Wang<sup>1*</sup></span>
+        <span><a href="https://wen-wq.github.io/" target="_blank" rel="noopener">Zexuan Wen</a><sup>3*</sup></span>
+        <span>Tiangang Luo<sup>2*</sup></span>
+        <span>Tianle Chen<sup>1&dagger;</sup></span>
+        <span>Zihan Zhou<sup>2</sup></span>
+        <span><a href="https://jun.engin.umich.edu/" target="_blank" rel="noopener">Jun Gao</a><sup>4,5</sup></span>
+        <span><a href="https://wenzhengchen.github.io/" target="_blank" rel="noopener">Wenzheng Chen</a><sup>1&ddagger;</sup></span>
+      </div>
+      <div class="affiliations">
+        <span><sup>1</sup>Peking University</span>
+        <span><sup>2</sup>Beijing University of Posts and Telecommunications</span>
+        <span><sup>3</sup>Sichuan University</span>
+        <span><sup>4</sup>University of Michigan</span>
+        <span><sup>5</sup>NVIDIA</span>
+      </div>
+      <p class="author-notes"><sup>*</sup>Equal contribution &nbsp;&middot;&nbsp; <sup>&dagger;</sup>Project leader &nbsp;&middot;&nbsp; <sup>&ddagger;</sup>Corresponding author</p>
+
+      <div class="hero-actions">
+        <a id="paper-resource" class="btn btn-primary" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Paper (Coming Soon)</span>
+        </a>
+        <a id="code-resource" class="btn btn-secondary" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span>Code &amp; Benchmark</span>
+        </a>
+        <a class="btn btn-secondary" href="assets/driveverse-film.mp4" download="DriveVerse.mp4">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Video (MP4)</span>
+        </a>
+        <a class="btn btn-ghost" href="#bibtex">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+          <span>BibTeX</span>
+        </a>
+      </div>
+
+      <figure class="teaser-card">
+        <img src="assets/teaser.webp?v=20261210-v3" alt="DriveVerse teaser: (a) composed events with controlled timing, (b) agentic driving world closed-loop rollout, and (c) benchmark policy evaluation.">
+        <figcaption>
+          <strong>Controllable safety-critical scenario generation with DriveVerse.</strong>
+          <strong>(a)</strong> Composed traffic events with controlled timing;
+          <strong>(b)</strong> Agent-driven interactions coupled with multi-view video synthesis;
+          <strong>(c)</strong> Closed-loop policy evaluation grounded by solvable reference rollouts.
+        </figcaption>
+      </figure>
+
+      <div class="stat-strip" role="list" aria-label="Key benchmark numbers">
+        <div class="stat" role="listitem">
+          <strong>90</strong>
+          <span>Curated Waymo-grounded safety-critical scenarios</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong>720</strong>
+          <span>Closed-loop rollouts across 8 policy configurations</span>
+        </div>
+        <div class="stat" role="listitem">
+          <strong>20&ndash;50%</strong>
+          <span>Tested policy success rate despite verified solutions</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Unified Project Video -->
+    <section class="section wrap" id="video" aria-labelledby="video-title">
+      <div class="section-head">
+        <h2 id="video-title">Overview Video</h2>
+        <p>Controllable scenario generation, interchangeable multi-view video models, and closed-loop policy evaluation.</p>
+      </div>
+      <div class="media-card">
+        <div class="video-frame" id="project-video-wrap">
+          <video id="project-video" controls playsinline preload="metadata" poster="assets/scenario-atlas.webp" aria-label="DriveVerse complete project video">
+            <source src="assets/driveverse-film.mp4?v=20261210-v6" type="video/mp4">
+          </video>
+          <div class="video-loader video-loader-dark" aria-hidden="true">
+            <span class="loader-badge">
+              <svg class="loader-ring" viewBox="0 0 28 28" focusable="false">
+                <circle class="loader-track" cx="14" cy="14" r="10.5"></circle>
+                <circle class="loader-arc" cx="14" cy="14" r="10.5"></circle>
+              </svg>
+            </span>
+          </div>
+        </div>
+        <div class="chapter-bar" role="group" aria-label="Video chapters">
+          <button type="button" class="chapter-btn active" data-seek="0" data-end="7.4">
+            <span class="chapter-time">0:00</span> Overview
+          </button>
+          <button type="button" class="chapter-btn" data-seek="7.4" data-end="16.67">
+            <span class="chapter-time">0:07</span> Diverse Scenarios
+          </button>
+          <button type="button" class="chapter-btn" data-seek="16.67" data-end="35.23">
+            <span class="chapter-time">0:17</span> Modular Video Models
+          </button>
+          <button type="button" class="chapter-btn" data-seek="35.23" data-end="49">
+            <span class="chapter-time">0:35</span> Reference vs. Tested
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Framework -->
+    <section class="section wrap" id="framework" aria-labelledby="framework-title">
+      <div class="section-head">
+        <h2 id="framework-title">Agentic Framework</h2>
+        <p>A shared harness links an <strong>inner interaction loop</strong> (closed-loop traffic dynamics + multi-view synthesis) with an <strong>outer refinement loop</strong> (reference-grounded assessment + experience memory).</p>
+      </div>
+
+      <figure class="figure-card">
+        <img src="assets/framework.png?v=final-paper" alt="DriveVerse framework overview: Scenario Generation, Adversarial Simulation, and Solvability Assessment subagents coupled with Traffic Dynamics, Video World Model, Ego Policy, and Experience Memory." loading="lazy">
+      </figure>
+
+      <div class="agent-grid">
+        <article class="agent-card">
+          <span class="agent-tag">Subagent G</span>
+          <h3>Scenario Generation</h3>
+          <p>Composes compound event timelines, participant missions, and behavioral interaction profiles from real-world road layouts and retrieved experience.</p>
+        </article>
+        <article class="agent-card">
+          <span class="agent-tag">Subagent A</span>
+          <h3>Adversarial Simulation</h3>
+          <p>Controls designated surrounding actors online in response to ego maneuvers under physical motion constraints, creating realistic conflicts without boundary violations.</p>
+        </article>
+        <article class="agent-card">
+          <span class="agent-tag">Subagent E</span>
+          <h3>Solvability Assessment</h3>
+          <p>Runs separate rollouts for a privileged reference policy and the tested policy under matched conditions, distilling verified capability gaps into experience memory.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- DriveForge World Model Integration -->
+    <section class="section wrap" id="showcase" aria-labelledby="showcase-title">
+      <div class="section-head">
+        <h2 id="showcase-title">DriveVerse &times; DriveForge</h2>
+        <p>DriveVerse integrates our sister work <a class="inline-link" href="https://arxiv.org/abs/2612.03708" target="_blank" rel="noopener">DriveForge</a> (<code>DriveForge-PAV-AR</code>) as a modular multi-camera video world model, comparing the Reference Policy (GPT-6.2 Astra) and DriveMA-2B across synchronized front three-camera PAV rollouts.</p>
+      </div>
+
+      <div class="showcase-card">
+        <div class="tab-bar" role="tablist" aria-label="DriveForge scenario selector">
+          <button type="button" id="scene-cutin" role="tab" aria-selected="true" data-scene="cutin">Urban Cut-In</button>
+          <button type="button" id="scene-night" role="tab" aria-selected="false" tabindex="-1" data-scene="night">Night Street</button>
+        </div>
+
+        <div id="showcase-panel" class="showcase-panel" role="tabpanel" aria-labelledby="scene-cutin">
+          <div class="video-stage" id="showcase-video-wrap">
+            <video id="showcase-video" controls playsinline muted loop preload="auto" poster="assets/df-cutin-compare3.webp?v=20261210-v8" aria-label="DriveForge-PAV-AR front three-camera comparison on an urban cut-in PAV scenario">
+              <source src="assets/df-cutin-compare3.mp4?v=20261210-v8" type="video/mp4">
+            </video>
+            <div class="video-loader" aria-hidden="true">
+              <span class="loader-badge">
+                <svg class="loader-ring" viewBox="0 0 28 28" focusable="false">
+                  <circle class="loader-track" cx="14" cy="14" r="10.5"></circle>
+                  <circle class="loader-arc" cx="14" cy="14" r="10.5"></circle>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-footer">
+          <p id="showcase-caption"><strong>PAV / DriveForge-PAV-AR (Urban Cut-In):</strong> Synchronized front 3-camera comparison &mdash; Reference Policy (GPT-6.2 Astra) vs. DriveMA-2B.</p>
+          <a class="jump-link" href="https://github.com/linghaiCTL/DriveForge" target="_blank" rel="noopener">DriveForge &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benchmark Results -->
+    <section class="section wrap" id="results" aria-labelledby="results-title">
+      <div class="section-head">
+        <h2 id="results-title">DriveVerse Benchmark Results</h2>
+        <p>Closed-loop evaluation of eight policy configurations across 90 curated Waymo-grounded scenarios (720 rollouts), each verified solvable by a successful reference rollout.</p>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Benchmark evaluation table">
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th scope="col">Policy</th>
+                <th scope="col"><abbr title="Success Rate (%)">SR</abbr> &uarr;</th>
+                <th scope="col"><abbr title="Collision Rate (%)">CR</abbr> &darr;</th>
+                <th scope="col"><abbr title="Impact Velocity (m/s)">IV</abbr> &darr;</th>
+                <th scope="col"><abbr title="Comfort (%)">C</abbr> &uarr;</th>
+                <th scope="col"><abbr title="Efficiency (%)">E</abbr> &uarr;</th>
+                <th scope="col"><abbr title="Overall Score (0-100)">OS</abbr> &uarr;</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">DriveMA-2B</th>
+                <td>35.56</td><td>36.67</td><td>7.77</td><td>60.03</td><td class="best">75.88</td><td>25.19</td>
+              </tr>
+              <tr>
+                <th scope="row">dVLM-AD</th>
+                <td>27.78</td><td>33.33</td><td>9.82</td><td>45.42</td><td>58.29</td><td>14.42</td>
+              </tr>
+              <tr>
+                <th scope="row">Fast-dDrive</th>
+                <td>31.11</td><td>24.44</td><td>10.80</td><td>53.82</td><td>55.63</td><td>18.26</td>
+              </tr>
+              <tr class="group-sep">
+                <th scope="row">AnchorReasoning (Qwen3)</th>
+                <td>37.78</td><td class="best">8.89</td><td class="best">3.07</td><td>42.15</td><td>43.90</td><td>17.10</td>
+              </tr>
+              <tr>
+                <th scope="row">AnchorReasoning (Cosmos)</th>
+                <td class="best">50.00</td><td>21.11</td><td>4.68</td><td>16.89</td><td>65.40</td><td>19.52</td>
+              </tr>
+              <tr class="group-sep">
+                <th scope="row">Qwen-Drive</th>
+                <td>38.89</td><td>42.22</td><td>7.55</td><td>83.94</td><td>75.20</td><td>30.95</td>
+              </tr>
+              <tr class="highlight-row">
+                <th scope="row">Qwen-Drive-R (SFT)</th>
+                <td>42.22</td><td>41.11</td><td>7.81</td><td class="best">84.45</td><td>75.18</td><td class="best">33.26</td>
+              </tr>
+              <tr>
+                <th scope="row">Qwen-Drive-R (RL)</th>
+                <td>20.00</td><td>55.56</td><td>8.18</td><td>79.80</td><td>75.24</td><td>14.70</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-meta">
+          <span><strong>Metrics:</strong> SR, CR, C, E in %; IV in m/s (collision rollouts); OS in [0, 100]. Best per column in accent bold.</span>
+          <span><strong>Takeaway:</strong> Low collision rate alone does not guarantee completion (AnchorReasoning Qwen3: 8.89% CR, 37.78% SR), while the highest overall scorer (Qwen-Drive-R SFT: 33.26 OS) still collides in 41.11% of rollouts.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BibTeX -->
+    <section class="section wrap bibtex-section" id="bibtex" aria-labelledby="bibtex-title">
+      <div class="bibtex-card">
+        <div class="bibtex-head">
+          <h2 id="bibtex-title">BibTeX</h2>
+          <button type="button" id="copy-bibtex" class="copy-btn">Copy citation</button>
+        </div>
+        <pre><code id="bibtex-code">@article{yang2026driveverse,
+  title   = {DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation},
+  author  = {Yang, Tianyi and Wang, Chenjin and Wen, Zexuan and Luo, Tiangang and
+             Chen, Tianle and Zhou, Zihan and Gao, Jun and Chen, Wenzheng},
+  year    = {2026}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>DriveVerse &middot; Agentic Driving World Modeling</span>
+    <a href="#top">Back to top &uarr;</a>
+  </footer>
+</body>
+</html>
