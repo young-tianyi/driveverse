@@ -249,7 +249,7 @@
   // Optional dynamic paper/code URLs from content.js
   const config = window.DRIVEVERSE || {};
   for (const [id, url, label] of [
-    ['paper-resource', config.paperUrl, 'Paper'],
+    ['paper-resource', config.paperUrl, 'Paper (arXiv)'],
     ['code-resource', config.codeUrl, 'Code & Benchmark']
   ]) {
     if (url && /^https?:\/\//i.test(url)) {
