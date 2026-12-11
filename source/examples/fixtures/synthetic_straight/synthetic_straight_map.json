@@ -1,0 +1,21 @@
+{
+  "roads": [
+    {
+      "id": "straight",
+      "coordinates": [
+        [
+          10.0,
+          45.0
+        ],
+        [
+          10.012,
+          45.0
+        ]
+      ],
+      "tags": {
+        "highway": "residential",
+        "lanes": "2"
+      }
+    }
+  ]
+}

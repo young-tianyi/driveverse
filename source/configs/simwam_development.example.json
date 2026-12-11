@@ -1,0 +1,13 @@
+{
+  "name": "simwam-waymo-rl",
+  "revision": "Waymo-RL-step2400-installed-20261105",
+  "factory": "closed_loop.model_adapters.simwam_development:create_policy",
+  "settings": {
+    "migration_root": "${DRIVEVERSE_DEVELOPMENT_ROOT}",
+    "checkpoint": "rl",
+    "seed": 42,
+    "num_steps": 10,
+    "dtype": "bfloat16",
+    "gpu": 1
+  }
+}

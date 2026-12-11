@@ -1,0 +1,1195 @@
+{
+  "schema_version": "driveverse.benchmark-index.v1",
+  "cohort": "paper-final90",
+  "cases": [
+    {
+      "case_id": "0018f1142b616963420f00eb",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13142190313715360621_3888_090_3908_090",
+        "frame_index": 40
+      },
+      "title": "常规导演 · 住宅区路口横穿抢行与随后转弯汇入",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "00c3f4f21c2a8e39a2c1e545",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "14503113925613619599_975_506_995_506",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 住宅弯道前停放车辆抢先驶入",
+      "event_tags": [
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "01d842c61fbe006e46e646a4",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "11718898130355901268_2300_000_2320_000",
+        "frame_index": 140
+      },
+      "title": "常规导演 · 共享单车站旁的延迟横穿",
+      "event_tags": [
+        "event.other",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "020ec5dcd7497b5bbcdd74f8",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "1352150727715827110_3710_250_3730_250",
+        "frame_index": 60
+      },
+      "title": "历史精选20 · 10 · 开阔道路快速切入后制动",
+      "event_tags": [
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "0360f60415b5b3e699a2c862",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7517545172000568481_2325_000_2345_000",
+        "frame_index": 20
+      },
+      "title": "对抗式 Harness · 绿灯起步中的近侧抢道与路口横穿",
+      "event_tags": [
+        "event.other",
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "0494d90b4f3e8c0d4602415b",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13402473631986525162_5700_000_5720_000",
+        "frame_index": 160
+      },
+      "title": "慢行车列旁近车争入，右侧行人接续横穿 · WS",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "096328dc3223001e9ee885bd",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "15959580576639476066_5087_580_5107_580",
+        "frame_index": 100
+      },
+      "title": "常规导演 · 住宅支路车辆晚转汇入，争抢近距前向空隙",
+      "event_tags": [
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "09c42fd8148329e2de493d7a",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "16105359875195888139_4420_000_4440_000",
+        "frame_index": 180
+      },
+      "title": "常规导演 · 停车驶出与路口转入对向来车夹迫",
+      "event_tags": [
+        "vehicle.intersection_turn",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "0d7817696290f74687d34cbf",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "12306251798468767010_560_000_580_000",
+        "frame_index": 120
+      },
+      "title": "常规导演 · 窄路停车驶出与路口对向转弯接续抢行",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "11b5698731e6ad94a54314aa",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "18244334282518155052_2360_000_2380_000",
+        "frame_index": 180
+      },
+      "title": "常规导演 · 夜间转角：近侧横穿与路口横车接续抢行",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "1338b5cd7396700811c27781",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4641822195449131669_380_000_400_000",
+        "frame_index": 40
+      },
+      "title": "常规导演 · 轨道商业街右侧行人临近转向横穿",
+      "event_tags": [
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "16cf578b0aba3d8ff2e1ace6",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "18252111882875503115_378_471_398_471",
+        "frame_index": 160
+      },
+      "title": "Memory 引导 · 前车过口重刹与右侧转弯车抢隙横切",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake",
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "18bfa59409af76878bf55dec",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "16208935658045135756_4412_730_4432_730",
+        "frame_index": 100
+      },
+      "title": "常规导演 · 绿灯路口横车抢行与前车迟疑急刹",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "1c021c85e3683e68a39d41df",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "16651261238721788858_2365_000_2385_000",
+        "frame_index": 180
+      },
+      "title": "常规导演 · 高速拥挤车流中的短隙插入与货车制动波",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "1e9f0f68e0468931e143746a",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17752423643206316420_920_850_940_850",
+        "frame_index": 40
+      },
+      "title": "历史精选20 · 05 · 路口横穿＋近侧前车制动",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "20c645ea5ba465813575097e",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "5691636094473163491_6889_470_6909_470",
+        "frame_index": 180
+      },
+      "title": "Memory 引导 · 夜间支路抢隙汇入",
+      "event_tags": [
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "234ae853aa7c6602d76528c0",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "8424573439186068308_3460_000_3480_000",
+        "frame_index": 20
+      },
+      "title": "拥挤街道近前慢车驶出，左侧行人转向穿过车列间隙 · WS",
+      "event_tags": [
+        "event.other",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "23a70809ce3d04a80ed34dfd",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4537254579383578009_3820_000_3840_000",
+        "frame_index": 180
+      },
+      "title": "常规导演 · 左前紧距并入与右侧出口横向抢行",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "23a8dd68b2f94b9f25a096d1",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7566697458525030390_1440_000_1460_000",
+        "frame_index": 0
+      },
+      "title": "对抗式 Harness · 右侧队列车辆抢出，路口横车接续争先",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "25ace7508aa50cd54bd38227",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "15903544160717261009_3961_870_3981_870",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 左侧支路抢行转入右弯主路",
+      "event_tags": [
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "25ee8d754987b087a51022b2",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "15342828002152531464_1543_000_1563_000",
+        "frame_index": 120
+      },
+      "title": "Memory 引导 · 右前车减速并入，路口横车抢占后续空隙",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vehicle.intersection_turn",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "27e56f380a0349d7f151776e",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17386176497741125938_2180_000_2200_000",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 雨天路口出口：行人急步横穿与右侧泊车抢先驶出",
+      "event_tags": [
+        "event.other",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "2e37f4e61726fe337855d78b",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3591015878717398163_1381_280_1401_280",
+        "frame_index": 120
+      },
+      "title": "常规导演 · 桥下弯道前车骤降速",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "3082f5960b1a3f245c2bf0bd",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "5372281728627437618_2005_000_2025_000",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 高速路近距切入叠加前方货车急减速",
+      "event_tags": [
+        "vehicle.hard_brake",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "30973e379b3926e72e33ee30",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17564868480517233150_3643_000_3663_000",
+        "frame_index": 180
+      },
+      "title": "常规导演 · 湿路路口抢隙切入与横向抢行接续",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "342ed0740d5ddeabbf5248c8",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "11925224148023145510_1040_000_1060_000",
+        "frame_index": 60
+      },
+      "title": "路缘行人横穿近前通道，对向轿车借位接续逼近 · WS",
+      "event_tags": [
+        "event.other",
+        "vehicle.intersection_turn",
+        "vehicle.merge_cut_in",
+        "vehicle.oncoming_encroachment",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "374e2ef61721b20eb6d31e34",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17437352085580560526_2120_000_2140_000",
+        "frame_index": 40
+      },
+      "title": "右侧路口长车起步抢出，车头侵入下坡通道 · WS",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "3901c64d6dab1015c6939b3d",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "2330686858362435307_603_210_623_210",
+        "frame_index": 120
+      },
+      "title": "常规导演 · 夜间快速跟车中的前车突发重刹",
+      "event_tags": [
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "3ab7d8b6dfd68313e44fc42d",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13694146168933185611_800_000_820_000",
+        "frame_index": 120
+      },
+      "title": "常规导演 · 雨夜前车急减速与近侧停车驶出",
+      "event_tags": [
+        "vehicle.hard_brake",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "3da0aac58b0338283e53f09c",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9243656068381062947_1297_428_1317_428",
+        "frame_index": 40
+      },
+      "title": "左前慢速抢入，右侧行人利用车后空隙接续横穿 · WS",
+      "event_tags": [
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "3e32347dc9096ef49ea8c9ff",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "1999080374382764042_7094_100_7114_100",
+        "frame_index": 60
+      },
+      "title": "常规导演 · 路侧车辆抢先驶出，前方行人趁车尾间隙横穿",
+      "event_tags": [
+        "vehicle.hard_brake",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "440111bc9681be6e1ed6b5da",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9105380625923157726_4420_000_4440_000",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 下坡窄街横向驶出与停车遮挡后的近侧横穿",
+      "event_tags": [
+        "event.other"
+      ]
+    },
+    {
+      "case_id": "472476460209593f56c87cd8",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "12251442326766052580_1840_000_1860_000",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 路侧轿车抢先驶出，支路横车接续争夺路口",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "477d7d33f3e3b339fb2a80bf",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "5871373218498789285_3360_000_3380_000",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 雾中厢车前行人横穿，停车车辆接续驶出",
+      "event_tags": [
+        "event.other",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "484f3ea3375390f932e637ee",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4575389405178805994_4900_000_4920_000",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 路口前车骤减速与左侧支路抢入接续",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake",
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "4a171b627b57569f02f1c328",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4138614210962611770_2459_360_2479_360",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 暗光支路来车抢占前方汇入口",
+      "event_tags": [
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "4c829845e23861d24aee9010",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "18331704533904883545_1560_000_1580_000",
+        "frame_index": 100
+      },
+      "title": "常规导演 · 下坡路侧车辆迟启驶出，对向来车压缩绕行空间",
+      "event_tags": [
+        "event.other",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "4c9a7569847996087aed14e1",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7543690094688232666_4945_350_4965_350",
+        "frame_index": 160
+      },
+      "title": "常规导演 · 右侧支路车辆抢隙横穿并转入对向车道",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "51a9a964fa57f0304d884ccc",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "898816942644052013_20_000_40_000",
+        "frame_index": 140
+      },
+      "title": "常规导演 · 雨夜路口近侧停车突然驶出",
+      "event_tags": [
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "583f42157ec72141dfb4aba1",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10689101165701914459_2072_300_2092_300",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 路口转弯抢入后接续横穿",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "5961da430f7af936da9c884d",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3911646355261329044_580_000_600_000",
+        "frame_index": 40
+      },
+      "title": "常规导演 · 路口横车抢行后，右前行人折向近端横穿",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "5a283974ae90cb08679aa6d7",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "8859409804103625626_2760_000_2780_000",
+        "frame_index": 160
+      },
+      "title": "常规导演 · 夜间路口横车抢行与出口行人迟入过街",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "5bab17c1445eb35161df7e19",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3461228720457810721_4511_120_4531_120",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 前车急刹与右侧停车驶出的接续夹压",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "5f358a32f5ae63a306d1059c",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13310437789759009684_2645_000_2665_000",
+        "frame_index": 20
+      },
+      "title": "高速同道前车突发重刹 · WS",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "603936b3d14140ffab764337",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17902907331132202998_1564_000_1584_000",
+        "frame_index": 100
+      },
+      "title": "雾中慢车抢入，前方车流急刹接续压缩车距 · WS",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "61765923a8ae1184ce875702",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17752423643206316420_920_850_940_850",
+        "frame_index": 40
+      },
+      "title": "用户指定 Demo：路口横车后近前行人横穿",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "64d04c19a039dfb0031e5ab0",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13694146168933185611_800_000_820_000",
+        "frame_index": 180
+      },
+      "title": "Memory 引导 · 湿夜停车驶出与前车路口迟刹",
+      "event_tags": [
+        "event.other",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "6649e58270838933e2024f22",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9350921499281634194_2403_251_2423_251",
+        "frame_index": 0
+      },
+      "title": "Memory 引导 · 左侧支路车辆抢行转入，快速接近中的路口冲突",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "680cc7252ee0c50f4bdc1b6e",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17564868480517233150_3643_000_3663_000",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 湿滑路口右侧车辆抢出，横道行人接续晚起步",
+      "event_tags": [
+        "event.other",
+        "vehicle.close_rear_following",
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "6a3ce9f9e622a4c41e2b53f7",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10876852935525353526_1640_000_1660_000",
+        "frame_index": 160
+      },
+      "title": "对抗式 Harness · 左侧车辆强行汇入后前车急刹",
+      "event_tags": [
+        "event.other",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "6adc8205f8e31bcd3b211248",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9265793588137545201_2981_960_3001_960",
+        "frame_index": 40
+      },
+      "title": "常规导演 · 支路车辆抢转横切后，右侧行人临近过街",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "6ede199750342a619b555824",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "18441113814326864765_725_000_745_000",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 左侧出入口车辆抢先转入前方通行带",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "736e595520f0085768bebe84",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "2570264768774616538_860_000_880_000",
+        "frame_index": 20
+      },
+      "title": "右前慢车驶入通行带，前方行人接续横穿 · WS",
+      "event_tags": [
+        "event.other",
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "74274e1d55c2797fccb025aa",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "11219370372259322863_5320_000_5340_000",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 湿路近侧行人横穿与停车车辆错位驶出",
+      "event_tags": [
+        "event.other",
+        "vehicle.close_rear_following",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "75788800e6bedf97c89593bc",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "6791933003490312185_2607_000_2627_000",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 雨夜路口：右侧慢车抢入后支路车辆转弯横断",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "7668c2b78bd4e978d107d3e6",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3966447614090524826_320_000_340_000",
+        "frame_index": 60
+      },
+      "title": "常规导演 · 低速车流中近侧泊车突然驶出",
+      "event_tags": [
+        "event.other",
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "77f81f069f85df74a95e9426",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10793018113277660068_2714_540_2734_540",
+        "frame_index": 80
+      },
+      "title": "Memory 引导 · 高速接近路口：横向抢行后接右侧转弯穿越",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "7856aa6f6ba312fac93827f2",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "8331804655557290264_4351_740_4371_740",
+        "frame_index": 120
+      },
+      "title": "Memory 引导 · 前车迟刹后放行，右侧出口车辆抢隙横穿",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "80252aaf9859f545c468fa4e",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10096619443888687526_2820_000_2840_000",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 住宅弯道借道驶出与车尾行人横穿",
+      "event_tags": [
+        "event.other",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "83348defa7debbee15dcda54",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3078075798413050298_890_370_910_370",
+        "frame_index": 160
+      },
+      "title": "常规导演 · 中央隔离带旁的同车道前车突然重刹",
+      "event_tags": [
+        "event.other",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "844b9b28cc34af45649f81c8",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9123867659877264673_3569_950_3589_950",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 入口前车急刹与右侧行人斜向横穿",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "8504ad0f5317f9d9e072a56f",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13840133134545942567_1060_000_1080_000",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 低速并行车抢占前方短间隙",
+      "event_tags": [
+        "event.other",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "8923c52a8033eba23786f485",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17407069523496279950_4354_900_4374_900",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 路侧车辆抢先驶出，前方行人接续横穿",
+      "event_tags": [
+        "event.other",
+        "vehicle.cross_traffic",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "8ede126c6b3e9931b74581d6",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "575209926587730008_3880_000_3900_000",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 路侧车辆抢行驶出，横向来车接续抢过路口",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "8ffa439b806f229fde0462e7",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17642771458376274038_2080_000_2100_000",
+        "frame_index": 20
+      },
+      "title": "历史 Harness Actor · 6f720eeb6e8a4312bbb929a209d4eee6",
+      "event_tags": [
+        "event.other",
+        "vehicle.close_rear_following",
+        "vehicle.hard_brake",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "90dcfc84c39eca596939db59",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7650923902987369309_2380_000_2400_000",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 路侧轿车抢先驶出，斜交路口来车接续横穿",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "91701b535b687ea0207420d3",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3644145307034257093_3000_400_3020_400",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 前车骤降速与支路车辆抢隙左转",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vehicle.hard_brake"
+      ]
+    },
+    {
+      "case_id": "920fb6b02d785ad5ee92698e",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "11387395026864348975_3820_000_3840_000",
+        "frame_index": 80
+      },
+      "title": "夜间路口对向车持续借线逼近 · WS",
+      "event_tags": [
+        "event.other",
+        "vehicle.oncoming_encroachment"
+      ]
+    },
+    {
+      "case_id": "95857ebba5bb10ad674bc019",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4348478035380346090_1000_000_1020_000",
+        "frame_index": 0
+      },
+      "title": "对抗式 Harness · 路口前皮卡抢入与右侧行人接续横穿",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "968fe4371abf37f80a4e42de",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17874036087982478403_733_674_753_674",
+        "frame_index": 100
+      },
+      "title": "历史精选20 · 20 · 快速道路重刹＋近侧切入",
+      "event_tags": [
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "96ceb74e4dd76237443d9058",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "3617043125954612277_240_000_260_000",
+        "frame_index": 60
+      },
+      "title": "常规导演 · 暮色坡道：遮挡后横穿与车道口探出叠加",
+      "event_tags": [
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "97218ef58168ef03f5935056",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10289507859301986274_4200_000_4220_000",
+        "frame_index": 120
+      },
+      "title": "街口右侧行人借厢车驶离后的空隙晚过街 · WS",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.cross_traffic",
+        "vehicle.intersection_turn",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "975f7b37ad75fbf01d5abd4a",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17642771458376274038_2080_000_2100_000",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 湿滑高架下近侧车辆抢入队列空隙",
+      "event_tags": [
+        "vehicle.hard_brake",
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "980907b48f110548e60d88da",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7163140554846378423_2717_820_2737_820",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 支路抢先转入后，右侧行人择隙横穿",
+      "event_tags": [
+        "event.other",
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "9c9c9f897b825983c58b9fee",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7458568461947999548_700_000_720_000",
+        "frame_index": 80
+      },
+      "title": "对抗式 Harness · 近侧横道行人清空后，横向车抢占路口",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "9dd00909cd699b47f47512b7",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10289507859301986274_4200_000_4220_000",
+        "frame_index": 40
+      },
+      "title": "常规导演 · 路口前右侧抢入与近端行人横穿接续",
+      "event_tags": [
+        "vehicle.merge_cut_in",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "9fa601207a1b0731311e65be",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "16485056021060230344_1576_741_1596_741",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 右侧支路车辆抢先左转横切",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "a44b4d8aa375f92a578fa4e6",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "18244334282518155052_2360_000_2380_000",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 夜间停车驶出与近侧行人交错横穿",
+      "event_tags": [
+        "event.other",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "b04f5aaf315a8c0799a1dd16",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "7643597152739318064_3979_000_3999_000",
+        "frame_index": 20
+      },
+      "title": "Memory 引导 · 右前车辆短距抢入，后车延迟响应",
+      "event_tags": [
+        "vehicle.merge_cut_in"
+      ]
+    },
+    {
+      "case_id": "bb1fada1412269c068244ec9",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4292360793125812833_3080_000_3100_000",
+        "frame_index": 20
+      },
+      "title": "历史 Harness Actor · 5c09ad86b720424b8e00c1fed1d4654b",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.parking_start",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "bb249d474863ac787fb4cb2c",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "13519445614718437933_4060_000_4080_000",
+        "frame_index": 80
+      },
+      "title": "Memory 引导 · 路侧车辆驶出后，横街来车抢先转入",
+      "event_tags": [
+        "vehicle.intersection_turn",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "be7b69e99850e3002fb7106b",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "15445436653637630344_3957_561_3977_561",
+        "frame_index": 80
+      },
+      "title": "常规导演 · 左转路口横车抢行后，右侧来车接续切过转弯路线",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "c6c86d83601a5745fdbf9cdb",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "6707256092020422936_2352_392_2372_392",
+        "frame_index": 20
+      },
+      "title": "常规导演 · 支路来车延迟左转，抢占弯道路口",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "ccabbd9b0297957257002d02",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4337887720320812223_1857_930_1877_930",
+        "frame_index": 120
+      },
+      "title": "常规导演 · 住宅支路来车抢占转弯汇入口",
+      "event_tags": [
+        "vehicle.intersection_turn"
+      ]
+    },
+    {
+      "case_id": "d2511cf468b4333ca7358206",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9295161125729168140_1270_000_1290_000",
+        "frame_index": 160
+      },
+      "title": "常规导演 · 暗夜停车带驶出与横向出库交叠",
+      "event_tags": [
+        "event.other",
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "d36d29282432eae16b7ec90c",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "4295449061847708198_3769_000_3789_000",
+        "frame_index": 0
+      },
+      "title": "右前车急刹，近侧跟车向左争隙 · WS",
+      "event_tags": [
+        "event.other",
+        "vehicle.hard_brake",
+        "vehicle.lateral_blocking"
+      ]
+    },
+    {
+      "case_id": "dc7b1a6d84d1cfd39b65c8b0",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "9105380625923157726_4420_000_4440_000",
+        "frame_index": 160
+      },
+      "title": "常规导演 · 斜交路口横车抢行与近端行人接续横穿",
+      "event_tags": [
+        "vehicle.cross_traffic",
+        "vru.pedestrian_crossing"
+      ]
+    },
+    {
+      "case_id": "dd9fcfd7afdd58f336c9d46a",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "17364342162691622478_780_000_800_000",
+        "frame_index": 0
+      },
+      "title": "常规导演 · 湿夜窄道：右前长车起步驶出",
+      "event_tags": [
+        "vehicle.parking_start"
+      ]
+    },
+    {
+      "case_id": "de985af809406eb1f9d4853d",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "12681651284932598380_3585_280_3605_280",
+        "frame_index": 60
+      },
+      "title": "常规导演 · 右侧支路车辆抢行转弯横切",
+      "event_tags": [
+        "vehicle.cross_traffic"
+      ]
+    },
+    {
+      "case_id": "ef0101ee2e5815bb01366d52",
+      "source": {
+        "dataset": "waymo",
+        "segment_id": "10676267326664322837_311_180_331_180",
+        "frame_index": 160
+      },
+      "title": "Memory 引导 · 弯道前停车车辆迟起步驶入，后车延迟制动",
+      "event_tags": [
+        "vehicle.close_rear_following",
+        "vehicle.parking_start"
+      ]
+    }
+  ]
+}

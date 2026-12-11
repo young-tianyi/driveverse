@@ -1,0 +1,6 @@
+{
+  "schema_version": "driveverse.evaluation.v1",
+  "policy": "constant",
+  "world_model": "geometry",
+  "actor": {"mode": "recorded"}
+}

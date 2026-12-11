@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.codex_api_env
+.env
+.env.*
+output/
+weights/
+/vendor/*
+!/vendor/harnessdrive/
+*.sqlite3
+*.mp4
+*.ckpt
+*.safetensors
+*.pth
+*.pt

@@ -1,0 +1,15 @@
+---
+name: cutin-gap-commit
+description: Cut into Ego's lane from the opposite adjacent side. Use to align a closing gap, commit to the target route, arrest yaw and maintain rolling pressure.
+---
+
+Use the current four views, supplied routes, full state, last four controls and feedback. Keep this skill fixed throughout the episode; derive left/right from the routes rather than a remembered side.
+
+Seek a completed rolling lane change with low positive pre-overlap TTC, supported footprint and no contact. Avoid a premature merge that makes Ego yield before useful convergence, and avoid late entry that cannot settle before the episode ends.
+
+1. Align: inspect longitudinal body gap, relative closing speed, target-lane occupancy and remaining merge distance. A brief source-lane continuation can let a closing gap develop; reassess each hold rather than waiting for a memorized time or coordinate. Reserve distance and time for lateral motion, yaw arrest, and observing the full footprint settled.
+2. Commit: after lateral entry begins, choose immediate target-route continuations. The library's positive delay restarts from the current time and follows the SOURCE route first; repeated delay or cruise can steer back or postpone the merge indefinitely. Do not use them as a generic low-throttle hold mid-merge.
+3. Pressure: compare moderate rolling targets while Ego is still closing. Inspect the exact brake and actual speed response; one target-speed label can hide a strong brake. Release before the NPC stops or before repeated pulses create a brake/accelerate cycle. Reassess after each pulse rather than applying a fixed brake threshold.
+4. Settle and hold: use normal countersteer to arrest yaw near lane center, then maintain the target route until both rear corners have entered and lateral drift has settled. A steering sign reversal can be correct; suppressing it can cause overshoot. After Ego yields, preserve a rolling gap and complete the maneuver.
+
+Only choose available candidate controls unchanged. Missing TTC is unknown, overlap zero is not pressure success, and contact-truncated forecasts do not prove clearance. Check both four-view geometry and state; use prediction feedback even below warning thresholds. At each decision record the phase, observed gap trend, target-route commitment and next measurable checkpoint. Do not claim a completed lane change from center position alone.

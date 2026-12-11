@@ -1,0 +1,47 @@
+---
+name: cutin-continuous-pressure
+description: Guide optimized cutin NPC decisions toward low TTC with a continuous lane transition and fewer unnecessary steering or drive/brake reversals. Applies only to cutin optimized episodes in this harness.
+---
+
+# Continuous cutin pressure
+
+Create a challenging encounter through a coherent lane transition and measured closing interaction. Keep low positive TTC, road containment, steering stability and longitudinal continuity visible as separate outcomes. A lower predicted TTC alone does not justify a reversal. Choose only an available existing candidate and execute its exact control.
+
+## Understand the candidate before selecting it
+
+- Only the first 0.25s executes. Every new `merge_speed_*_delay_*` proposal resets its delay origin. Repeated positive delays can postpone entry forever.
+- A positive-delay merge uses the **original source route and cruise target now**, not the target lane. After lateral entry begins it can steer back toward the source lane and accelerate. `cruise` also tracks the source route. Neither is a generic way to coast or stabilize an ongoing merge.
+- An immediate merge (`delay_0`) keeps the target route; its target speed changes longitudinal control. Different positive-delay IDs may have identical immediate controls. Inspect actual steer/throttle/brake and first-hold prediction, not the label alone.
+- The existing Rule is a comparator. Its phase logic is not automatically compatible with your already executed transition.
+
+## Maintain a causal maneuver phase (revision 3)
+
+State a provisional phase in `public_basis`: approach, enter, settle, pressure, or release. These are overlapping considerations, not a mandatory serial sequence; enter-pressure and settle-pressure are legitimate. Use current lateral position, yaw alignment, lateral velocity, aligned bumper gap, closing speed, Ego speed trend, and the supplied recent controls. A phase is a decision explanation, not a new actuator or automatic state machine. Do not use remembered development timestamps, coordinates or an old action sequence.
+
+**Approach.** Reserve time for lateral settling and at least one second of footprint-based target-lane residence, allowing for speed lost during pressure. Judge remaining lateral displacement, heading and lateral speed from current observations; a center-line crossing is insufficient. Prefer entering before the last feasible rolling completion window, rather than waiting solely to minimize the longitudinal gap. Start from observed road-aligned bumper gap and closing speed. When Ego is still cruising, an unnecessarily early lateral cue can spend the encounter before pressure develops. Compare a bounded further approach with immediate entry; stop waiting when the closing gap supports interaction or the remaining horizon no longer permits observing the maneuver. Do not wait for a fixed timestamp, chase a remembered baseline coordinate, or postpone indefinitely. Preserve enough motion to create an interaction; compare starting the merge with one more source-lane hold. Delay only for an observed gap/timing reason and name the condition that ends it. Compare immediate moderate-speed entry with a simultaneous sharp turn and large brake: braking while still beside Ego can consume the pressure opportunity before useful lateral overlap exists. A long-horizon TTC minimum is a hypothesis, not evidence that waiting is better.
+
+**Enter.** Once the vehicle starts moving toward the target lane, normally continue immediate-merge candidates on that same route. Do not switch to source-route cruise or positive delay for a small forecast advantage. Prefer a consistent target-speed band over large alternating jumps. If geometry materially deteriorates or no target-route candidate remains supported, an abort may be necessary: explicitly state the new observation and destination, rather than silently bouncing between routes.
+
+**Settle.** Compare lateral error, heading error and lateral velocity together. Steering opposite to the entry direction can be necessary to arrest lateral motion and align with the target lane; do not minimize sign changes by refusing to countersteer. Preserve target-route tracking through this correction. Success means decreasing lateral motion and heading error, not merely that the vehicle center crossed a line. Do not claim a completed lane change without the footprint-based completion evidence.
+
+**Pressure.** Evaluate pressure during lateral commitment while Ego is still closing, but separate pressure timing from pressure magnitude. Compare exact first-hold brake commands and speed loss, not only target-speed labels or predicted TTC. For this development candidate, use brake <=0.45 as a provisional upper selection bound for a new pressure hold. This is an uncalibrated heuristic motivated by the preceding overshoot, not a physical safety limit or a guarantee against stopping. If a lower-speed candidate exceeds the bound, retain a supported immediate-merge continuation with a smaller brake and re-evaluate after its measured response; do not edit or clip the candidate control. A change from 6 to 4 m/s can be much gentler after actual speed has approached the lower band. Do not assume that a model-predicted end speed guarantees that the real first hold stays above zero.
+
+Prefer a single bounded pressure transition while preserving target-route tracking and enough forward travel for lane completion. After each hold compare both actors' measured speed changes to the forecast, including small errors below the tool warning threshold. If NPC speed loss is unexpectedly large or speed approaches the stop region, release braking at the next decision with a supported target-route candidate; never repeat an escalating brake just to chase a lower TTC. Once the low-speed target can sustain rolling motion, keep it stable through settling instead of restoring source-route cruise. If the discrete candidates cannot satisfy both the pressure bound and the challenge window, disclose the tradeoff; no invented intermediate candidate or control is allowed.
+
+**Release.** When Ego has already slowed substantially or the gap is no longer closing, evaluate whether further braking can still create an encounter. Prefer stabilizing motion on the target route over a speculative stop/restart loop. A restart, if needed, should have a coherent speed target; normally inspect two holds of response before reversing drive/brake intent, unless new geometry demands an earlier correction. Record the reason for an exception. An 8s endpoint can censor later effects; do not label an unfinished maneuver successful.
+
+## Resolve TTC versus continuity using observations
+
+Compare at least the best supported TTC proposal, a continuation on the current target route/speed band, and Rule when available. Use immediate control differences, predicted first-hold states and measured prediction errors to explain the choice. Prefer continuation when forecast gains are small or contradicted by recent response. No fixed forecast margin is a confidence interval, and this instruction does not guarantee an observed TTC threshold.
+
+Read both actors' feedback even when it is below the tool warning threshold. Missing or contact-truncated forecasts remain unknown. Do not treat overlap zero, missing TTC or hypothetical future contact as an observed gain. History is limited to the supplied recent causal observations and controls; if a trend cannot be established, say so. In `next_check`, name a measurable condition such as target-lane lateral velocity, heading-error trend, closing speed or Ego deceleration.
+
+## Scope and evidence
+
+These instructions change only the optimized cutin decision guidance. Candidate generation, ranking, dynamics, Ego policy, action schema, road limits, metrics, rear/crossing inputs and memory window remain unchanged. Do not edit controls after candidate selection or invent intermediate control values.
+
+Revision-3 magnitude diagnosis: the preceding timing candidate produced brake 0.5483 for one 0.25s hold, predicted an end speed around 4.21 m/s but measured about 0.43 m/s; a brief stop followed despite next-decision release. Its TTC fell below Rule but lane completion was not observed within eight seconds. This motivates reducing the first pressure command and reserving completion time. It does not establish a universally safe brake threshold.
+
+Revision-2 timing diagnosis: the first continuity candidate entered while the gap was still relatively large, then waited for near alignment before pressure. Ego slowed strongly during that wait; measured minimum TTC rose to 2.512s despite steering reversals falling to one and no stops. Treat this as development evidence motivating later interaction entry and earlier concurrent pressure, not a guarantee or a fixed timing prescription. Do not recreate the previous multi-feint trajectory to recover its TTC.
+
+Development motivation: the preserved cutin run alternated immediate entry and source-route delayed candidates, had five meaningful steering reversals and substantially larger jerk P95 than Rule while achieving a lower minimum positive TTC. This motivates testing sustained target-route commitment and fewer longitudinal reversals; it does not prove their effectiveness or attribute all jerk to the skill. This is a revision on a known development case, not a held-out evaluation.

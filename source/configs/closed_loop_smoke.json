@@ -1,0 +1,18 @@
+{
+  "schema_version": "closed_loop.config.v1",
+  "scenario": {
+    "sample_id": "synthetic_straight", "seed": 17, "traffic_profile": "urban_moderate",
+    "start_s_m": 160.0, "initial_speed_mps": 2.0,
+    "duration_s": 3.0, "dt_s": 0.5, "physics_dt_s": 0.025
+  },
+  "world_model": {
+    "factory": "closed_loop.model_adapters.backends:create_identity_backend",
+    "python": "${PYTHON}", "python_path": [], "working_dir": "${PROJECT_ROOT}",
+    "view": "front_wide", "width_px": 960, "height_px": 540,
+    "condition_period_s": 0.1, "history_frames": 8, "timeout_s": 30.0,
+    "settings": {}, "required_paths": []
+  },
+  "agent": {"factory": "demo", "python_path": [], "environment": {}},
+  "output": {"video": true},
+  "server": {"host": "127.0.0.1", "port": 8766}
+}

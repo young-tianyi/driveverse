@@ -1,0 +1,5 @@
+{
+  "schema_version": "driveverse.score-index.v1",
+  "case_ids": ["synthetic-pass", "synthetic-contact", "synthetic-short-progress"],
+  "policy_ids": ["synthetic-policy"]
+}

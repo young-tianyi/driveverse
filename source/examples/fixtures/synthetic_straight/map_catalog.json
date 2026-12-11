@@ -1,0 +1,11 @@
+{
+  "maps": [
+    {
+      "sample_id": "synthetic_straight",
+      "map_id": "synthetic_straight",
+      "geometry": {
+        "local_path": "examples/fixtures/synthetic_straight/synthetic_straight_map.json"
+      }
+    }
+  ]
+}

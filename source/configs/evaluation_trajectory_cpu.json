@@ -1,0 +1,15 @@
+{
+  "schema_version": "driveverse.evaluation.v1",
+  "policy": {
+    "adapter": "trajectory",
+    "settings": {
+      "planner_factory": "examples.trajectory_planner:create_planner",
+      "planner_settings": {"acceleration_mps2": -0.5},
+      "camera_history_frames": 4,
+      "ego_history_samples": 16,
+      "lookahead_s": 0.75
+    }
+  },
+  "world_model": "geometry",
+  "actor": {"mode": "recorded"}
+}

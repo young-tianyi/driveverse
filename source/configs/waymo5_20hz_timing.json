@@ -1,0 +1,9 @@
+{
+  "camera_period_s": 0.05,
+  "video_fps": 20,
+  "policy_period_s": 0.25,
+  "ordinary_actor_period_s": 0.5,
+  "physics_period_s": 0.016666666666666666,
+  "harness_timing": "preserve original replan durations, decision timestamps and native 20 Hz dynamics",
+  "recorded_actor_timing": "preserve historical command timestamps; ordinary_actor_period_s applies to newly planned online actors"
+}

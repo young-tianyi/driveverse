@@ -1,0 +1,43 @@
+{
+  "version": "executed_event_feedback_v2_geometry_diversity",
+  "high_pressure_event_coverage_ranges": {
+    "cut_in": [
+      0.25,
+      0.3
+    ],
+    "pedestrian_crossing": [
+      0.2,
+      0.25
+    ],
+    "lead_hard_brake": [
+      0.2,
+      0.25
+    ],
+    "parking_exit": [
+      0.15,
+      0.2
+    ],
+    "junction_crossing": [
+      0.15,
+      0.2
+    ],
+    "junction_merge": [
+      0.08,
+      0.12
+    ],
+    "oncoming_encroachment": [
+      0.05,
+      0.08
+    ],
+    "lateral_blocking": [
+      0.1,
+      0.15
+    ],
+    "close_rear_following": [
+      0.15,
+      0.2
+    ]
+  },
+  "suggestion_weight": "clip((target_midpoint+0.02)/(observed_rate+0.02),0.7,2.5) * max(0,target_lower-observed_rate)/(target_lower+0.02)",
+  "notes": "Soft suggestions only. Path geometry classified near corridor entry, not route endpoint; no oncoming or full-stop default."
+}

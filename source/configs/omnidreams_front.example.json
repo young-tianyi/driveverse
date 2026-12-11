@@ -1,0 +1,56 @@
+{
+  "factory": "closed_loop.model_adapters.omnidream:create_backend",
+  "python": "${DRIVEVERSE_DEVELOPMENT_ROOT}/envs/omnidreams/bin/python",
+  "python_path": [
+    "${DRIVEVERSE_DEVELOPMENT_ROOT}/repos/omnidreams/integrations_v2/omnidreams",
+    "${DRIVEVERSE_DEVELOPMENT_ROOT}/repos/omnidreams/flashdreams"
+  ],
+  "working_dir": "${PROJECT_ROOT}",
+  "view": "front_wide",
+  "width_px": 1280,
+  "height_px": 704,
+  "condition_period_s": 0.03333333333333333,
+  "history_frames": 16,
+  "timeout_s": 900.0,
+  "environment": {
+    "PYTHONPATH": "${DRIVEVERSE_DEVELOPMENT_ROOT}/repos/omnidreams/flashdreams:${DRIVEVERSE_DEVELOPMENT_ROOT}/repos/omnidreams/integrations_v2",
+    "PATH": "${DRIVEVERSE_DEVELOPMENT_ROOT}/envs/omnidreams/bin:/usr/local/cuda-12.8/bin:/usr/local/bin:/usr/bin:/bin",
+    "HF_HOME": "${DRIVEVERSE_DEVELOPMENT_ROOT}/cache/openmodels_waymo/hf",
+    "HF_HUB_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "HF_HUB_DISABLE_IMPLICIT_TOKEN": "1",
+    "TOKENIZERS_PARALLELISM": "false",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "4",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "CUDA_VISIBLE_DEVICES": "1",
+    "PYTHONNOUSERSITE": "1",
+    "OPENBLAS_NUM_THREADS": "4",
+    "XDG_CACHE_HOME": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/xdg",
+    "TORCH_HOME": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/torch",
+    "TRITON_CACHE_DIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/triton",
+    "TORCH_EXTENSIONS_DIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/extensions",
+    "TORCHINDUCTOR_CACHE_DIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/inductor",
+    "CUDA_CACHE_PATH": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/cuda",
+    "MPLCONFIGDIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/matplotlib",
+    "TMPDIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/tmp",
+    "FLASHDREAMS_CACHE_DIR": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/flashdreams",
+    "FLASHDREAMS_PREPARATION_ISSUES_PATH": "${PROJECT_ROOT}/output/development_pilot/runtime_cache/preparation_issues.txt",
+    "CUDA_HOME": "/usr/local/cuda-12.8",
+    "TORCH_CUDA_ARCH_LIST": "8.0",
+    "CPATH": "${DRIVEVERSE_OMNIDREAM_CPATH}"
+  },
+  "settings": {
+    "model_factory": "closed_loop.model_adapters.omnidreams:load_model",
+    "backend_name": "waymo-human-review",
+    "checkpoint_path": "${DRIVEVERSE_DEVELOPMENT_ROOT}/weights/omnidreams/single_view/2b_res720p_30fps_i2v_hdmap_distilled.pt",
+    "device": "cuda:0",
+    "fps": 30,
+    "vae_path": "${DRIVEVERSE_DEVELOPMENT_ROOT}/weights/omnidreams/autoencoders/lightvaew2_1.pth",
+    "decoder_path": "${DRIVEVERSE_DEVELOPMENT_ROOT}/weights/omnidreams/autoencoders/lighttaew2_1.pth",
+    "text_encoder_path": "${DRIVEVERSE_DEVELOPMENT_ROOT}/weights/Cosmos-Reason1-7B"
+  },
+  "required_paths": [
+    "${DRIVEVERSE_DEVELOPMENT_ROOT}/weights/omnidreams/single_view/2b_res720p_30fps_i2v_hdmap_distilled.pt"
+  ]
+}

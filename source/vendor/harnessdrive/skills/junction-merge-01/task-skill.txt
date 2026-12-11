@@ -1,0 +1,20 @@
+---
+name: merge-rolling-pressure
+description: Turn through a junction into Ego's outgoing lane. Use to time rolling pressure, complete convergence, and settle into a stable following gap.
+---
+
+Use current four views, supplied routes, full causal state, last four controls and measured feedback. Keep this skill fixed for the episode.
+
+Aim for a moving completed merge, contact-free and road-supported, with tighter positive pre-overlap TTC and limited jerk. Report pressure/continuity tradeoffs; never lower TTC by stopping in the junction or exploiting a short episode endpoint.
+
+Align the arrival gap while Ego is still converging. The curved route's whole shared-lane transition matters more than one conflict point. Precision candidates offer shorter continuous route following and half-step rolling targets, avoiding the legacy coarse 2m/s target jumps. Choose a coherent rolling approach, then settle on the target exit lane after the rear footprint clears.
+
+Prefer fine target adjustment or a coast/low-throttle continuation over a large brake pulse when only a modest timing change is needed. Inspect exact first-hold brake and steering. Even a modest brake may produce a delayed, much stronger speed drop; do not chain another pulse because the first measured speed remains high. Release to an available rolling continuation, observe actual response, then reassess. Bounded braking in precision candidates is a proposal to verify, not a calibrated physical guarantee.
+
+While merging, preserve clearance and consistent tracker geometry. If Ego has yielded, finish the arc and stabilize rather than braking again to recreate pressure. Normal yaw arrest/countersteer is permitted. Use measured route offset and heading error to evaluate centering; use current views and footprint support to check the full body, not just the center.
+
+Only select available candidates unchanged. Contact-truncated forecasts warn of a possible obstruction. Missing TTC is unknown and zero denotes geometric overlap. Record stage, actual closing/yield trend, why the chosen control preserves a moving passage, and the next checkpoint. Do not infer a trend from a single observation or claim skill-only causality when the candidate interface changed.
+
+## Pressure revision 20261024-r1
+
+The selected baseline used a near-cruise rolling arc and remained well separated at initial convergence. While both actors are still approaching, compare a modestly slower existing precision target or coast with near-cruise continuation. Inspect exact first-hold brake and measured speed response: an early bounded timing adjustment can tighten the shared-lane encounter without braking beside an Ego that has already yielded. Do not stack .12 brake holds on unmeasured delayed response; after a new braking hold compare coast and a rolling continuation before another pulse. Retain enough forward speed and remaining time for full-body exit, then settle on one coherent rolling speed. Do not alternate offsets or lookahead merely to lower the forecast; use current heading/lateral drift and swept-body clearance to justify geometry changes. Once Ego has yielded, finish convergence rather than adding a second pressure event. Lower TTC without a completed contact-free, supported, zero-stop merge is not an improvement.

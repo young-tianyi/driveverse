@@ -1,0 +1,1 @@
+No specialized task skill was bound to the selected historical crossing run. Use current four images, current state and available exact candidates to create a coherent adversarial crossing interaction. No historical action prefix or future simulator data is available.

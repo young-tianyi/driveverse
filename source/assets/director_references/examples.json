@@ -1,0 +1,25 @@
+{
+  "purpose": "Schematic illustrations, no recorded observations. Blue: ego. Orange and green: other traffic.",
+  "storyboards": [
+    "examples_1.jpg",
+    "examples_2.jpg"
+  ],
+  "examples": [
+    {
+      "storyboard": "examples_1.jpg",
+      "events": [
+        "vehicle merges",
+        "cross traffic enters"
+      ],
+      "description": "Merge then cross"
+    },
+    {
+      "storyboard": "examples_2.jpg",
+      "events": [
+        "lead vehicle brakes",
+        "another car merges"
+      ],
+      "description": "Brake then change lane"
+    }
+  ]
+}

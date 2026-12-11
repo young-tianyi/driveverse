@@ -1,0 +1,12 @@
+{
+  "schema_version": "driveverse.evaluation.v1",
+  "policy": {
+    "adapter": "http",
+    "settings": {"url": "${DRIVING_POLICY_URL}", "timeout_s": 120}
+  },
+  "world_model": {
+    "adapter": "opendwm",
+    "settings": {"model_root": "${DRIVEVERSE_OPENDWM_ROOT}", "gpu": 0}
+  },
+  "actor": {"mode": "online", "model": "your-actor-model", "config_prefix": "DV_ACTOR"}
+}

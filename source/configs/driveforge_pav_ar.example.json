@@ -1,0 +1,34 @@
+{
+  "schema_version": "driveverse.evaluation.v1",
+  "views": [
+    "front_wide",
+    "cross_right",
+    "rear_right",
+    "rear_left",
+    "cross_left"
+  ],
+  "policy": {
+    "adapter": "vlm",
+    "settings": {
+      "model": "your-vlm-model",
+      "config_prefix": "DV_EGO"
+    }
+  },
+  "world_model": {
+    "adapter": "driveforge",
+    "settings": {
+      "driveforge_root": "${DRIVEFORGE_ROOT}",
+      "checkpoint": "${DRIVEFORGE_CHECKPOINT}",
+      "aux_dir": "${DRIVEFORGE_AUX_DIR}",
+      "python": "${DRIVEFORGE_PYTHON}",
+      "decoder": "native",
+      "gpu": 0,
+      "seed": 42
+    }
+  },
+  "actor": {
+    "mode": "online",
+    "model": "your-vlm-model",
+    "config_prefix": "DV_ACTOR"
+  }
+}

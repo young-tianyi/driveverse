@@ -1,0 +1,12 @@
+# Shared orchestrator and CPU examples. OpenDWM and OmniDreams run in separate GPU environments (docs/runtime.md).
+numpy>=1.26,<3
+scipy>=1.11,<2
+opencv-python-headless>=4.8,<6
+# Director and scene-selector utilities use pandas.
+pandas>=2.1,<4
+pyarrow>=14,<26
+pillow>=10,<12
+shapely>=2.0,<3
+transforms3d>=0.4,<1
+av>=12,<20
+matplotlib>=3.8,<4

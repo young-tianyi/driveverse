@@ -1,0 +1,10 @@
+{
+  "direct": "Qwen-Drive",
+  "drivema": "DriveMA-2B",
+  "dvlm_ad": "dVLM-AD",
+  "fast_ddrive": "Fast-dDrive",
+  "rl": "Qwen-Drive-R (RL)",
+  "sft": "Qwen-Drive-R (SFT)",
+  "anchor_qwen3": "AnchorReasoning (Qwen3-VL-8B)",
+  "anchor_cosmos2b": "AnchorReasoning (Cosmos-Reason2-2B)"
+}

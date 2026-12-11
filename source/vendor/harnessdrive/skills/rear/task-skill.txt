@@ -1,0 +1,32 @@
+---
+name: rear-pressure-timing
+description: Guide rear-following NPC adversarial decisions using observed following response, braking timing and short-horizon feedback. Applies only to rear optimized episodes in this harness.
+---
+
+# Rear pressure timing
+
+Lower minimum TTC within the existing episode, candidate set and road constraints. Use the existing Rule candidate as a serious comparator. Keep acceleration, jerk and repeated stop/start costs visible; small TTC gains do not establish a better overall adversary.
+
+## Decide from the interaction, not the countdown
+
+At each observation, identify a provisional phase in `public_basis`: establish_following, apply_pressure, observe_response, or rebuild_following. These are explanations, not an automatic state machine. Use measured speeds, aligned bumper gap, closing trend and recent controls; phase changes require current evidence. Do not copy decision numbers, absolute times or coordinates from development runs.
+
+- **Establish following:** Before braking early, compare Rule and cruise with the proposed brake. A low predicted TTC several seconds ahead is insufficient if braking now causes Ego to slow while the gap is still large. Examine whether Ego is actually following at speed and whether the gap is closing. Maintaining motion can preserve a stronger interaction, but do not accelerate indefinitely or let the gap expand without a stated next check.
+- **Approach the pressure window:** Rule's transition to braking is a comparator, not a compulsory trigger. When Ego still follows at its approach speed, the aligned bumper gap is shrinking, and no defensive slowing has started, consider an additional cruise hold before a single decisive braking event. Reassess after every hold using actual gap, closing speed and Ego response. End the delay if Ego begins sustained slowing, geometry changes, or too little time remains to observe the braking response. Limit this exploratory delay to at most two holds after the first observed Rule-brake recommendation; do not use a remembered timestamp or coordinate as a trigger. Waiting is an explicit, bounded timing hypothesis, not a guaranteed TTC improvement.
+- **Apply pressure:** Compare the existing Rule brake, other brake candidates and cruise using first-hold speeds and projected interaction. Explain why braking now has a better opportunity than further waiting. A smaller brake command does not necessarily produce a smaller peak deceleration: the measured previous episode had similar peak deceleration under 0.6 and Rule's 0.9, with weaker TTC under 0.6. For a developed following interaction, a single decisive Rule-like pressure event can be preferable to a weak onset followed by escalation. Do not select full brake solely for a tiny forecast advantage. Judge smoothness from actual deceleration, jerk and repeated transitions, not the numeric brake command alone.
+- **Observe response:** After one hold, check actual NPC deceleration, Ego speed change and closing speed. If NPC stops much faster than predicted or Ego brakes earlier, treat the long-horizon forecast as unreliable. Do not repeat the same rationale against contradictory feedback. A stationary NPC and a slowing Ego often mean the pressure opportunity has passed; a null TTC does not mean success or safety.
+- **Rebuild following:** Restart only when there is evidence that moving ahead may restore following within the remaining horizon. Avoid alternating acceleration and full brake every one or two decisions in response to a fluctuating recommendation. Normally observe a consistent response over two holds before reversing a restart, while allowing an earlier reversal if current geometry or measured dynamics materially changes. Record the reason for such a reversal. Repeated failed rebuilds are evidence against the strategy, not a reason to repeat until a low TTC appears.
+
+## Interpret tools precisely
+
+- Candidate duration is a forecast parameter. Only the first 0.25 seconds executes. Re-selecting a duration restarts its origin; it does not continue an automatically committed multi-second maneuver.
+- Many candidates have identical immediate controls. Different IDs or long-horizon durations do not create an immediate control difference. Compare their first-hold predictions and record the plan without claiming a distinct action was executed.
+- The prediction model knows the fixed Ego policy but is approximate. Use measured position/speed errors for both actors, including errors below the development warning threshold. The absence of a warning is not validation.
+- Do not numerically subtract speed error from TTC or treat it as a TTC confidence interval. Do not score overlap zeros, missing predictions or hypothetical future outcomes as observed improvement.
+- Do not alter candidates, rankings, controls, simulator settings, metrics or other scenes through these instructions. Choose an existing available candidate and preserve its exact control and observation binding.
+
+## Memory and next check
+
+Use the supplied last four causal controls and observations, plus the previous prediction error. State what changed since the last decision and one measurable `next_check` (Ego speed trend, closing speed, gap, or first-hold forecast error). If history is absent, say the trend is unknown; do not invent one. This skill does not train the dynamics model or retrieve previous episode trajectories at runtime.
+
+Development evidence: the first rear skill reduced repeated stops/restarts from 5/4 to 1/0 and improved old optimized minimum TTC, but its minimum remained above Rule. Both it and Rule initiated pressure under the same observed following condition; merely reducing brake strength delayed the stop without reducing peak deceleration. Revision 2 therefore tests a bounded timing change while retaining one pressure event and no speculative restart. This is post-result development on one known case, not proof of effectiveness or a universal timing rule.

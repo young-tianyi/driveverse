@@ -1,0 +1,9 @@
+{
+  "schema_version": "driveverse.evaluation.v1",
+  "policy": {
+    "adapter": "http",
+    "settings": {"url": "${DRIVING_POLICY_URL}", "timeout_s": 30}
+  },
+  "world_model": {"factory": "examples.world_model:create_world_model"},
+  "actor": {"mode": "recorded"}
+}
